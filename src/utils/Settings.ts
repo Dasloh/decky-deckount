@@ -7,6 +7,7 @@ export enum Setting {
   REGION = "region",
   SHOW_KEYSHOPS = "showKeyshops",
   LOCALE = "locale",
+  POSITION = "position",
   NOTIFIED_VERSION = "notifiedVersion",
 }
 
@@ -38,6 +39,7 @@ export class Settings {
     region: "fr",
     showKeyshops: true,
     locale: "auto",
+    position: "top",
     notifiedVersion: "",
   };
 

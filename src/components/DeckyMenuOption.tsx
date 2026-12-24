@@ -62,6 +62,8 @@ const DeckyMenuOption = ({ serverApi }: { serverApi: ServerAPI }) => {
     saveApiKey,
     region,
     saveRegion,
+    position,
+    savePosition,
     showKeyshops,
     toggleShowKeyshops,
     locale,
@@ -167,6 +169,19 @@ const DeckyMenuOption = ({ serverApi }: { serverApi: ServerAPI }) => {
           </div>
         </PanelSectionRow>
       ) : null}
+
+      <PanelSectionRow>
+        <DropdownItem
+          label={t("settings.position.label")}
+          rgOptions={[
+            { data: "top", label: t("settings.position.top") },
+            { data: "purchase", label: t("settings.position.purchase") },
+            { data: "floating", label: t("settings.position.floating") },
+          ]}
+          selectedOption={position}
+          onChange={(o) => savePosition(o.data)}
+        />
+      </PanelSectionRow>
 
       <PanelSectionRow>
         <DropdownItem

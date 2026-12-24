@@ -39,4 +39,14 @@ export const ja: Record<string, string> = {
   "update.current": "プラグインは最新です。",
   "update.failed": "確認できませんでした",
   "update.toast": "v{v} が利用可能です。Decky メニュー → Deckount からインストールできます。",
+
+  // Store display
+  "settings.position.label": "ストアでの表示位置",
+  "settings.position.top": "ゲーム画像の下",
+  "settings.position.purchase": "購入オプションの下",
+  "settings.position.floating": "フローティングバー",
+  "store.official": "公式",
+  "store.keyshops": "キーショップ",
+  "store.low": "最安値",
+  "store.close": "非表示",
 };

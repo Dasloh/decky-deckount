@@ -44,4 +44,14 @@ export const fr: Record<string, string> = {
   "update.current": "Le plugin est à jour.",
   "update.failed": "Vérification impossible",
   "update.toast": "La v{v} est disponible. Menu Decky → Deckount pour l'installer.",
+
+  // Store display
+  "settings.position.label": "Affichage dans le magasin",
+  "settings.position.top": "Sous les images du jeu",
+  "settings.position.purchase": "Sous les options d'achat",
+  "settings.position.floating": "Bandeau flottant",
+  "store.official": "Officiel",
+  "store.keyshops": "Keyshops",
+  "store.low": "Plus bas",
+  "store.close": "Masquer",
 };
