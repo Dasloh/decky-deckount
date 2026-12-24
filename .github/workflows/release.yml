@@ -1,0 +1,57 @@
+# À chaque envoi sur main : compile et vérifie.
+# Si la version de package.json n'a pas encore de release, la publie.
+name: Build and release
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: python3 -m py_compile main.py
+      - run: npm run package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: package
+          path: out/
+          if-no-files-found: error
+
+  release:
+    if: github.event_name == 'push'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: package
+          path: out/
+      - name: Publish when the version is new
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v$(node -p "require('./package.json').version")"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "$TAG already published"
+          else
+            gh release create "$TAG" out/Deckount.zip out/update.json \
+              --target "$GITHUB_SHA" --title "$TAG" --generate-notes
+          fi

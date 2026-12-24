@@ -1,0 +1,17 @@
+{
+  "name": "Deckount",
+  "author": "Dasloh",
+  "flags": [],
+  "publish": {
+    "tags": [
+      "store",
+      "prices",
+      "keyshops",
+      "deals"
+    ],
+    "description": "Steam store prices from GG.deals (unofficial).",
+    "image": ""
+  },
+  "version": "1.0.0",
+  "main": "main.py"
+}
