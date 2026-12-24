@@ -39,4 +39,14 @@ export const ar: Record<string, string> = {
   "update.current": "الإضافة محدّثة.",
   "update.failed": "تعذّر التحقق",
   "update.toast": "الإصدار v{v} متاح. قائمة Decky ← Deckount لتثبيته.",
+
+  // Store display
+  "settings.position.label": "الموضع في صفحة المتجر",
+  "settings.position.top": "أسفل صور اللعبة",
+  "settings.position.purchase": "أسفل خيارات الشراء",
+  "settings.position.floating": "شريط عائم",
+  "store.official": "رسمي",
+  "store.keyshops": "متاجر المفاتيح",
+  "store.low": "الأدنى",
+  "store.close": "إخفاء",
 };

@@ -39,4 +39,14 @@ export const ru: Record<string, string> = {
   "update.current": "Установлена последняя версия.",
   "update.failed": "Не удалось проверить",
   "update.toast": "Доступна v{v}. Меню Decky → Deckount, чтобы установить.",
+
+  // Store display
+  "settings.position.label": "Расположение в магазине",
+  "settings.position.top": "Под изображениями игры",
+  "settings.position.purchase": "Под вариантами покупки",
+  "settings.position.floating": "Плавающая панель",
+  "store.official": "Офиц.",
+  "store.keyshops": "Кейшопы",
+  "store.low": "Минимум",
+  "store.close": "Скрыть",
 };

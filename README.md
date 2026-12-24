@@ -6,6 +6,8 @@ A [Decky Loader](https://decky.xyz) plugin that shows [GG.deals](https://gg.deal
 
 For each game you see the current price and the historical low, for both official stores and keyshops, with a link to the GG.deals page.
 
+Choose where prices appear in the plugin settings: below the game images, below the purchase options, or in a floating bar that stays on screen while you scroll.
+
 > Based on [Deckdeals](https://github.com/ebdevag/optideck-deckdeals) by Optideck. Prices are provided by [GG.deals](https://gg.deals). Unofficial project, not affiliated with GG.deals or Valve.
 
 ## Requirements
@@ -57,7 +59,7 @@ This plugin is distributed under the [GPL-3.0](LICENSE).
 
 ## Français
 
-Un plugin [Decky Loader](https://decky.xyz) qui affiche les prix [GG.deals](https://gg.deals) sur les pages du magasin Steam, **keyshops compris** : prix actuel et plus bas historique, boutiques officielles et keyshops.
+Un plugin [Decky Loader](https://decky.xyz) qui affiche les prix [GG.deals](https://gg.deals) sur les pages du magasin Steam, **keyshops compris** : prix actuel et plus bas historique, boutiques officielles et keyshops. L'affichage se règle : sous les images du jeu, sous les options d'achat, ou en bandeau flottant.
 
 > Prix fournis par [GG.deals](https://gg.deals). Projet non officiel, sans lien avec GG.deals ni Valve.
 

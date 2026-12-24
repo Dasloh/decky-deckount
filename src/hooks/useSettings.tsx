@@ -7,6 +7,7 @@ export function useSettings() {
   const [apiKey, setApiKey] = useState<string>(SETTINGS.defaults.apiKey);
   const [region, setRegion] = useState<string>(SETTINGS.defaults.region);
   const [showKeyshops, setShowKeyshops] = useState<boolean>(SETTINGS.defaults.showKeyshops);
+  const [position, setPosition] = useState<string>(SETTINGS.defaults.position);
   const [locale, setLocaleState] = useState<string>(SETTINGS.defaults.locale);
 
   useEffect(() => {
@@ -26,6 +27,9 @@ export function useSettings() {
 
       const r = await SETTINGS.load(Setting.REGION);
       if (mounted && r) setRegion(String(r));
+
+      const p = await SETTINGS.load(Setting.POSITION);
+      if (mounted && p) setPosition(String(p));
 
       const s = await SETTINGS.load(Setting.SHOW_KEYSHOPS);
       if (mounted && s !== undefined) setShowKeyshops(Boolean(s));
@@ -53,6 +57,11 @@ export function useSettings() {
     SETTINGS.save(Setting.REGION, v);
   };
 
+  const savePosition = (v: string) => {
+    setPosition(v);
+    SETTINGS.save(Setting.POSITION, v);
+  };
+
   const toggleShowKeyshops = () => {
     const v = !showKeyshops;
     setShowKeyshops(v);
@@ -72,6 +81,8 @@ export function useSettings() {
     saveApiKey,
     region,
     saveRegion,
+    position,
+    savePosition,
     showKeyshops,
     toggleShowKeyshops,
     locale,

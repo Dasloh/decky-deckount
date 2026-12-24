@@ -39,4 +39,14 @@ export const zh: Record<string, string> = {
   "update.current": "插件已是最新版本。",
   "update.failed": "无法检查更新",
   "update.toast": "v{v} 已发布。前往 Decky 菜单 → Deckount 安装。",
+
+  // Store display
+  "settings.position.label": "商店页面中的位置",
+  "settings.position.top": "游戏图片下方",
+  "settings.position.purchase": "购买选项下方",
+  "settings.position.floating": "悬浮栏",
+  "store.official": "官方",
+  "store.keyshops": "密钥商店",
+  "store.low": "史低",
+  "store.close": "隐藏",
 };
